@@ -1,0 +1,17 @@
+# Data files
+*.jsonl
+*.gz
+*.csv
+
+# Python
+__pycache__/
+*.pyc
+
+# Local environments
+.env
+venv/
+env/
+
+# Outputs (optional: you might want to keep images in if you want them on GitHub)
+# *.png 
+# *.md
