@@ -1,0 +1,9 @@
+Period,Query,Top 5 TF-IDF Context Words
+Pre-1800 (Unified Era),philosophy,"natural (2.70), nature (2.43), experimental (1.98), author (1.77), london (1.73)"
+Pre-1800 (Unified Era),science,"philosophical (2.48), knowledge (2.16), feveral (2.08), branches (2.06), art (2.03)"
+Pre-1800 (Unified Era),experiment,"weight (3.31), letter (2.84), air (2.47), communicated (2.41), water (2.33)"
+Pre-1800 (Unified Era),system,"world (1.52), hath (1.46), mechanical (0.94), regnault (0.93), philofophy (0.88)"
+1800-1850 (Specialized Era),philosophy,"natural (110.61), chemistry (78.55), professor (58.08), history (52.19), mechanics (50.25)"
+1800-1850 (Specialized Era),science,"london (92.08), general (86.34), art (83.59), john (83.40), conducted (80.07)"
+1800-1850 (Specialized Era),experiment,"nature (4.28), experiments (4.16), water (3.93), electricity (3.57), theory (3.54)"
+1800-1850 (Specialized Era),system,"observations (17.07), sect (16.28), natural (13.95), motion (12.68), bodies (12.30)"

@@ -1,7 +1,6 @@
 # Data files
 *.jsonl
 *.gz
-*.csv
 
 # Python
 __pycache__/
